@@ -4,6 +4,8 @@
 
 主题是 [Shirone](https://github.com/LyraVoid/Shirone)，以 npm 包 `shirones` 安装。推送到 `main` 后，GitHub Actions 会自动构建并把静态文件发布到服务器。
 
+第一次启用自动发布：在 GitHub 仓库网页上新建 `.github/workflows/deploy.yml`，把本仓库 `docs/github-actions-deploy.yml` 的内容完整粘贴进去，提交到 `main`。当前命令行凭证没有 `workflow` 权限，不能直接创建工作流文件。启用后，再推送到 `main` 就会自动发布。
+
 ## 发布一篇新文章
 
 npm 包模式没有 `pnpm new-post` 命令，直接在仓库里新建 Markdown 即可。
